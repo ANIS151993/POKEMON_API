@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.env
+.DS_Store
+Thumbs.db
+*.Zone.Identifier
+*:Zone.Identifier
+characters-server/
+mongodb/
+package-lock.json
+pokemon-json/package-lock.json
+.claude/
+.tools/
+state/

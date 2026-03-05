@@ -1,0 +1,23 @@
+{
+  "name": "pokemon-universe-api",
+  "version": "1.0.0",
+  "description": "Animated Pokemon explorer with synchronized local datasets",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pull:pokemon": "node scripts/pull-pokemon-characters.mjs"
+  },
+  "keywords": [
+    "pokemon",
+    "api",
+    "javascript",
+    "pokeapi"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
